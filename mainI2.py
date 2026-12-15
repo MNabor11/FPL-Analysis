@@ -1,6 +1,5 @@
 import pandas as pd
-import requests
-from flask import Flask, render_template, jsonify
+from flask import Flask, render_template, jsonify, request
 from FPLLeagueDataI2 import GettingLeagueData, elementData, fplData
 from OldSeasonDataI2 import S2526Total, S2425Total, S2324Total
 from OldWeeklyDataI2 import S2526Weekly, S2425Weekly, S2324Weekly
@@ -18,10 +17,11 @@ def home():
 
 @app.route("/api/player-stats")
 def main():
-    status = True
-    while status:
+    while True:
+
         user_league_id = input("(-9999 to cancel)\nEnter league ID: ")
-        if user_league_id.isdigit():
+        clientLeague_id = request.args.get("leagueID")
+        if clientLeague_id.isdigit():
 
             # pulling league name and manager data
             try:
@@ -54,10 +54,10 @@ def main():
             # print(merge_player)
             merge_manager_player = pd.merge(
                 manager_data_df, merge_player, left_on='ID', right_on="Owner", how="inner").drop(columns=['Owner'])
-            print(merge_manager_player.tail(30))
+            # print(merge_manager_player.tail(30))
 
             # old total season data s23 - s2526
-            get_old_season_data = input(
+            """get_old_season_data = input(
                 "Do you want to get old season data? (y/n): ").lower()
             if get_old_season_data == "y":
                 # total season data for 25/26
@@ -89,7 +89,7 @@ def main():
             elif get_old_season_data == "n":
                 print("Skipping old season data.")
             else:
-                print("Invalid input. Please enter 'y' or 'n'.")
+                print("Invalid input. Please enter 'y' or 'n'.")"""
         elif user_league_id != -9999:
             print("Ending...")
             break
@@ -97,7 +97,7 @@ def main():
             print("Invalid input \nTry again...\n")
         else:
             print("Invalid")
-    return jsonify(merge_manager_player)
+    return jsonify(merge_manager_player.to_dict(orient='records'))
 
 
 if __name__ == "__main__":

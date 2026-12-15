@@ -17,8 +17,8 @@
     <section>
         <h3 class="h3-background">Search your League ID</h3>
         <form action="/search" method="GET" class="search-container">
-            <input type="text" class="search-input" name="query" placeholder="Enter League ID" required>
-            <button type="submit" class="search-btn">Search</button>
+            <input type="text" class="search-input" name="leagueID" id="leagueID" placeholder="Enter League ID" required>
+            <button id="button" type="submit" class="search-btn">Search</button>
         </form>
     </section>
 
@@ -28,11 +28,12 @@
 
     <section>
         <h3 class="h3-background" id="message"></h3>
+        <p id="time"></p>
         <h4>Manager: <span id="Manager">Loading...</span></h4>
-        <script src="../static/learningJS.js"></script>
-        <script src="{{ url_for('static', filename='learningJS.js') }}"> </script>
-    </section>
 
+    </section>
+    <script src="../static/learningJS.js"></script>
+    <script src="{{ url_for('static', filename='learningJS.js') }}"> </script>
 </body>
 
 </html>
