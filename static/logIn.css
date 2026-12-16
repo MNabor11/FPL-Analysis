@@ -121,3 +121,13 @@ background-color: #6ec598;
 .search-input:hover{
     background-color:#102b40;
 }
+.cAccount{
+    text-decoration: none;
+    color:#78D8A6;
+    font-size: 15px;
+    float:right;
+    padding: 0px 125px;
+}
+.cAccount:hover{
+    color:#6ec598;
+}
