@@ -6,18 +6,25 @@
         <link rel="stylesheet" href="../static/logIn.css">
     </head>
     <body>
-            <ul>
-                <li><a style = "font-weight: bold; float: left;" href="#home">Home</a></li>
-                <li><a href="#Fantasy">Fantasy</a></li>
-                <li><a href = "#Team">Team</a></li>
-                <li><a href = "#H2H">H2H</a></li>
-                <li><a href ="#Search">Search</a></li>
-                <li><a href = "#Mock">Mock Team</a></li>
-                <li style="float:right; border-radius: 6px; background-color: #78D8A6; padding: 0px; margin:0%"> <a href = "#Log In">Log In</a></li>
+            <nav>
+            <ul class="navBar">
+                <li class ="nav-left"><a href="#home">Home</a></li>
+
+                <li class = "navCenter">
+                <a href="#Fantasy">Fantasy</a>
+                <a href = "#Team">Team</a>
+                <a href = "#H2H">H2H</a>
+                <a href ="#Search">Search</a>
+                <a href = "#Mock">Mock Team</a>
+                </li>
+
+                <li class = 'nav-right'> <a href = "#Sign Up">Sign Up</a></li>
             </ul>
+            </nav>
+
             <div class =blue_container>
             <div class = "blue">
-                <h4 style="color:#78D8A6; font-size: 15px; text-align: left;">Fantasy League Companion</h4>
+                <h4 style="color:#78D8A6; font-size: 15px; text-align: left; padding:5px 10px; ">Fantasy League Companion</h4>
                 <h1>Back for the next gameweek?</h1>
                 <h4>Track your league, scout your next transer and see how your squad stack up.</h4>
             </div>
@@ -33,12 +40,12 @@
                  </form>
                 <h3>Password</h3>
                  <form class ="search-container">
-                    <input type="text" class="search-input" placeholder="Enter password">
+                    <input type="password" class="search-input" placeholder="Enter password">
                  </form>
                 
                
                 <form >
-                     <button id = "login_Button"> log in -></button>
+                     <button id = "login_Button"> log in</button>
                 </form>
             </div>
             </div>
