@@ -25,7 +25,10 @@ nav{
     text-decoration: none;
 }
 .navCenter a:hover{
-    color:#78D8A6
+    color:#78D8A6;
+    border-radius: 6px;
+    background-color: #19314d;
+    padding:5px;
 }
 .nav-left{
     margin-right: auto;

@@ -12,7 +12,11 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    return render_template("fplWebpage.html")
+    return render_template("fantasy.html")
+@app.route("/login")
+def login():
+    return render_template("logIn.html")
+
 
 
 @app.route("/api/player-stats")

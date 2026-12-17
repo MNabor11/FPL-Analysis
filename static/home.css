@@ -56,3 +56,15 @@ nav{
 .nav-right:hover{
     background-color: #6ec598;
 }
+.darkBlue-container{
+     display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.darkBlue{
+    margin:40px;
+    height: 296px;
+    width: 1200px;
+    background-color: #0f53b3;
+    border-radius: 10px;
+}
