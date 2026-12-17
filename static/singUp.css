@@ -56,3 +56,19 @@ nav{
 .nav-right:hover{
     background-color: #6ec598;
 }
+.id-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    gap:40px;
+   
+}
+.userBox{
+    height: 608px; 
+    width: 608px;
+    background-color: #122438;
+    border-radius: 10px;
+    color:white;
+    text-align:center;
+}
