@@ -1,6 +1,6 @@
 import pandas as pd
 from flask import Flask, render_template, jsonify, request
-from FPLLeagueData import GettingLeagueData, elementData, fplData
+from py.leagueData import GettingLeagueData, elementData, fplData
 import numpy as np
 
 
